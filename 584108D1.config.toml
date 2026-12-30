@@ -1,0 +1,36 @@
+# ==============================================================================
+# Profil specifique : The King of Fighters '98 Ultimate Match (KOF98UM)
+# Title ID : 584108D1
+# Optimise pour : Intel(R) UHD Graphics (Correction ecran cyan / artefacts 2D)
+# ==============================================================================
+
+[Content]
+license_mask = 1
+
+[Display]
+fullscreen = true
+postprocess_antialiasing = "none"
+postprocess_scaling_and_sharpening = "bilinear"
+present_letterbox = true
+
+[GPU]
+gpu = "d3d12"
+render_target_path_d3d12 = "rov"
+draw_resolution_scale_x = 1
+draw_resolution_scale_y = 1
+vsync = false
+framerate_limit = 60
+async_shader_compilation = true
+occlusion_query = "fast"
+readback_resolve = "fast"
+texture_point_snap = true
+clear_memory_page_state = true
+
+[GPU.Debug]
+native_stencil_value_output_d3d12_intel = false
+gamma_render_target_as_unorm16 = false
+
+[General]
+apply_patches = true
+discord = false
+priority_class = 1
